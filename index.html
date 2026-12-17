@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Informativa sulla privacy - Arcturus Extension Bar</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSegoe UI, sans-serif;
+      line-height: 1.65;
+      background: #f7f8fa;
+      color: #202124;
+    }
+    main {
+      max-width: 760px;
+      margin: 3rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 16px rgba(0,0,0,.08);
+    }
+    h1 { line-height: 1.2; }
+    h2 { margin-top: 2rem; }
+    li { margin: .35rem 0; }
+    a { color: #0969da; }
+    @media (max-width: 600px) {
+      main { margin: 0; padding: 1.25rem; border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Informativa sulla privacy - Arcturus Extension Bar</h1>
+    <p><strong>Ultimo aggiornamento:</strong> dicembre 2026</p>
+
+    <h2>1. Titolare e ambito</h2>
+    <p>La presente informativa descrive il trattamento dei dati da parte dell'estensione per Google Chrome Arcturus Extension Bar.</p>
+
+    <h2>2. Raccolta e trasmissione dei dati</h2>
+    <p>Arcturus Extension Bar non raccoglie, non archivia su server remoti, non vende e non trasmette a terze parti alcun dato personale, dato di identificazione, cronologia di navigazione, contenuto delle pagine web o altra informazione dell'utente.</p>
+    <p>L'estensione non utilizza strumenti di tracciamento, cookie di profilazione o servizi di analisi (analytics).</p>
+
+    <h2>3. Dati trattati esclusivamente in locale</h2>
+    <p>Per garantire il proprio funzionamento, l'estensione elabora e memorizza esclusivamente sul dispositivo dell'utente (tramite <code>chrome.storage.local</code>):</p>
+    <ul>
+      <li>Le preferenze di visualizzazione (stato aperto/chiuso della barra, dimensione della barra, modalità solo icone).</li>
+      <li>L'elenco degli identificativi delle estensioni scelte dall'utente per comparire nella barra.</li>
+    </ul>
+    <p>L'accesso all'elenco delle estensioni installate nel browser (tramite l'API <code>chrome.management</code>) avviene unicamente in locale per visualizzare nome, icona e stato di attivazione dei pulsanti nella barra e per riattivare o avviare l'estensione selezionata dall'utente.</p>
+
+    <h2>4. Autorizzazioni sui siti web</h2>
+    <p>L'autorizzazione di accesso alle pagine web (permesso <code>all_urls</code> e API <code>scripting</code>) viene utilizzata esclusivamente per mostrare l'interfaccia grafica della barra nella parte superiore delle schede aperte quando attivata dall'utente.</p>
+    <p>Nessun dato presente nelle pagine visitate viene letto, modificato per altri fini o inviato all'esterno.</p>
+
+    <h2>5. Contatti</h2>
+    <p>Per qualsiasi domanda relativa alla presente informativa sulla privacy è possibile contattare lo sviluppatore all'indirizzo: <a href="mailto:francesco1987@gmail.com">francesco1987@gmail.com</a></p>
+  </main>
+</body>
+</html>
